@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY – SUNNY BACKGROUND IMAGE */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(255, 236, 179, 0.35),
+            rgba(255, 236, 179, 0.35)
+        ),
+        url("images/bg.jpg") no-repeat center center / cover;
+    background-attachment: fixed;
+    color: #1f2933;
+    transition: all 0.6s ease;
+}
+
+/* NAVBAR – WARM GLASS */
+.navbar {
+    background: rgba(255, 255, 255, 0.65) !important;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(255, 193, 7, 0.35);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: #f59e0b !important;
+    letter-spacing: 1px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    margin-top: 45px;
+    padding: 28px;
+    border-radius: 26px;
+    display: flex;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 25px 45px rgba(255, 193, 7, 0.35);
+    animation: slideDown 0.8s ease;
+}
+
+.search-box input {
+    flex: 1;
+    border-radius: 40px;
+    padding: 14px 22px;
+    border: none;
+    outline: none;
+    background: #fffaf0;
+}
+
+.search-box button {
+    border-radius: 40px;
+    padding: 14px 36px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    border: none;
+    color: white;
+    transition: all 0.35s ease;
+}
+
+.search-box button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(245, 158, 11, 0.5);
+}
+
+/* WEATHER CARD */
+.weather-card {
+    margin-top: 40px;
+    padding: 45px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 35px 70px rgba(255, 193, 7, 0.4);
+    transition: all 0.6s ease;
+    animation: fadeUp 1s ease;
+}
+
+/* HOVER EFFECT */
+.weather-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 45px 90px rgba(245, 158, 11, 0.55);
+}
+
+/* WEATHER TEXT */
+.weather-card h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #f59e0b;
+}
+
+.weather-card h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    margin: 15px 0;
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.weather-card p {
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #374151;
+}
+
+/* WEATHER ICON */
+.weather-card img {
+    width: 135px;
+    animation: float 4s ease-in-out infinite;
+    filter: drop-shadow(0 8px 18px rgba(245, 158, 11, 0.5));
+}
+
+/* WEATHER DETAILS */
+.weather-card .col {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 236, 179, 0.65);
+    transition: all 0.4s ease;
+}
+
+.weather-card .col:hover {
+    transform: scale(1.08);
+    background: rgba(255, 236, 179, 0.85);
+}
+
+/* HISTORY */
+.history {
+    margin-top: 60px;
+    padding: 30px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 30px 65px rgba(255, 193, 7, 0.4);
+}
+
+.history h4 {
+    font-weight: 700;
+    color: #f59e0b;
+}
+
+.list-group-item {
+    background: rgba(255, 236, 179, 0.6);
+    border: none;
+    border-radius: 16px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    transition: all 0.35s ease;
+}
+
+.list-group-item:hover {
+    transform: translateX(10px);
+    background: rgba(255, 236, 179, 0.9);
+}
+
+/* FOOTER */
+footer {
+    margin-top: 70px;
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #374151;
+    opacity: 0.85;
+}
+
+/* DARK MODE (SUNSET EVENING) */
+.dark-mode {
+    background:
+        linear-gradient(
+            rgba(30, 58, 138, 0.6),
+            rgba(30, 58, 138, 0.6)
+        ),
+        url("images/bg.jpg") no-repeat center center / cover;
+}
+
+.dark-mode .navbar,
+.dark-mode .search-box,
+.dark-mode .weather-card,
+.dark-mode .history {
+    background: rgba(255, 255, 255, 0.25) !important;
+    color: #ffffff;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+}
